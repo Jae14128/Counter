@@ -5,5 +5,3 @@ This is a React counter component that can increment, decrement, and reset.
  The reset function runs setCount(0) to return the counter back to 0.
  The onClick event handler links each HTML button to its respective JavaScript update function.
  Lastly, the export default Counter imports this component so it can be used in other application files.
-
-# counter-project-app

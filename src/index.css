@@ -1,0 +1,32 @@
+body{
+  background: rgb(33, 96, 33); 
+}
+
+.counter-container{
+
+text-align:center;
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif ;
+color: rgb(201, 213, 27);
+ 
+}
+
+.count-display {
+font-size:12em;
+margin-top:0;
+margin-bottom: 55px;
+}
+
+.counter-button{
+  width: 150px ;
+  height:50px;
+  font-size: 1em;
+  font-weight:bold;
+  margin: 0px 5px;
+  border:none;
+  border-radius: 4px;
+  cursor:pointer;
+}
+
+.counter-button:hover{
+  background: rgb(40, 152, 40); 
+}
